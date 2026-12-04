@@ -1,5 +1,7 @@
 # HRMS QA Assignment
 
+![Can the clock catch a double punch? Compare the expected attendance decision with the actual result for each test case. scenario: duplicate punch   ·   expected: reject   ·   actual: accept   ·   passed: 0](assets/project-illustration.jpg)
+
 This repository contains the work done for the QA Engineer Fellowship at DeepThought. It includes:
 
 - Manual and automated test cases
